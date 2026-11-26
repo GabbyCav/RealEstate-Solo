@@ -5,3 +5,4 @@ pycaret==3.3.2
 scikit-learn==1.4.2
 scipy==1.11.4
 streamlit==1.50.0
+six==1.16.0
